@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 2026 - Inovação e Sustentabilidade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1 class="logo">Projeto <span>Agrinho 2026</span></h1>
+            <nav>
+                <ul>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#importancia">Importância</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="banner">
+        <div class="banner-text">
+            <h2>Tecnologia a Serviço do Campo</h2>
+            <p>Cultivando um futuro sustentável através da educação e da inovação agrícola.</p>
+            <a href="#sobre" class="btn">Saiba Mais</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="container section">
+        <h2>Sobre o Agrinho</h2>
+        <p>O Programa Agrinho é o maior programa de responsabilidade social do Sistema FAEP, levando conhecimento sobre sustentabilidade, cidadania e inovação para as escolas, conectando o campo e a cidade.</p>
+    </section>
+
+    <section id="importancia" class="bg-light section">
+        <div class="container">
+            <h2 class="text-center">Pilares do Futuro Agrícola</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Sustentabilidade</h3>
+                    <p>Preservação dos recursos naturais e uso consciente da água no manejo da terra.</p>
+                </div>
+                <div class="card">
+                    <h3>Tecnologia</h3>
+                    <p>Uso de drones, sensores e inteligência para otimizar a produção e evitar desperdícios.</p>
+                </div>
+                <div class="card">
+                    <h3>Educação</h3>
+                    <p>Formar cidadãos conscientes da importância do agronegócio sustentável no dia a dia.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="container section">
+        <h2>Faça Parte da Mudança</h2>
+        <p>Envie sua ideia ou sugestão sobre como a tecnologia pode ajudar o campo!</p>
+        
+        <form id="agrinhoForm">
+            <div class="form-group">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" required placeholder="Digite seu nome">
+            </div>
+            <div class="form-group">
+                <label for="ideia">Sua Ideia Sustentável:</label>
+                <textarea id="ideia" rows="4" required placeholder="Compartilhe sua ideia para o agronegócio..."></textarea>
+            </div>
+            <button type="submit" class="btn">Enviar Ideia</button>
+        </form>
+        
+        <div id="mensagemSucesso" class="hidden">
+            <p>🎉 Obrigado por enviar sua ideia! Juntos construímos um campo melhor.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Concurso Agrinho - Categoria Desenvolvimento Front-End. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
